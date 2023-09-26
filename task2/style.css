@@ -6,40 +6,27 @@ body {
   width: 786px;
 }
 
+input[type="text"]:focus {
+  color: #000000;
+}
+
 .search {
   height: 136px;
   width: 786px;
-  /* display: block; */
-  /* padding: 12px 30px 26px 30px; */
-  /* border-bottom: gray dashed; */
-  /* position: relative; */
 }
 
 .search .search-box {
-  /* display: block; */
-  /* height: 100px; */
-  /* width: 720px; */
-  /* margin: 12px 30px; */
   height: 100px;
   width: 720px;
-  /* padding: 38px 0px 38px 100px; */
-  /* padding-left: 100px; */
   text-indent: 90px;
   margin: 12px 33px 24px 33px;
   padding: 0px;
   font-size: 20pt;
-  /* display: block; */
   color: #6d7280;
-  /* box-sizing: border-box; */
   background: #f4f3f3;
-  /* border: none; */
   border: 3px solid #f4f3f3;
   box-sizing: border-box;
 }
-
-/* .search .search-bar {
-  position: relative;
-} */
 
 .search .search-bar .blue-car {
   position: absolute;
@@ -59,7 +46,8 @@ body {
 
 .content {
   height: 984px;
-  background-image: url("assets/background.png");
+  background: url("assets/background.png") -900px;
+  background-size: cover;
 }
 
 .content .msg {
@@ -71,11 +59,6 @@ body {
   font-weight: 700;
   letter-spacing: 0.8px;
 }
-
-/* .content .msg::after {
-  content: url("assets/red-car.png");
-  display: inline-block;
-} */
 
 .content .booking {
   width: 770px;
@@ -105,7 +88,6 @@ body {
   height: 104px;
   border: none;
   padding: 0px;
-  /* position: relative; */
 }
 
 .content .booking .input-box {
@@ -192,7 +174,6 @@ body {
   font-weight: bold;
   margin: 0;
   text-align: end;
-  /* letter-spacing: -0.5px; */
 }
 
 .content .more .more-arrow {
